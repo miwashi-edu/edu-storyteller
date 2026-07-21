@@ -1,0 +1,30 @@
+.story {
+    position: relative;
+}
+
+.navigation {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 12px 20px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 999px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navigation button {
+    cursor: pointer;
+    padding: 8px 16px;
+}
+
+.navigation button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}

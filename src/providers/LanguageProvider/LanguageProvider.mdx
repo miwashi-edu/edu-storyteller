@@ -1,0 +1,56 @@
+{/* LanguageProvider docs */}
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Providers/LanguageProvider" />
+
+# LanguageProvider
+
+Manages the active language and exposes a `t()` function for translating story text. The chosen language is saved in the browser and restored on the next visit.
+
+---
+
+## Props
+
+| Prop | Type | Default | Description |
+|---|---|---|---|
+| `defaultLocale` | `string` | `"ti"` | Language shown on first visit |
+| `translations` | `object` | `{}` | All translations, imported from `src/config` |
+
+---
+
+## Usage
+
+```jsx
+import { useLanguage } from '@/providers';
+
+function MyComponent() {
+  const { t, language, setLanguage } = useLanguage();
+
+  return (
+    <>
+      <h1>{t('roosters_plan.title')}</h1>
+      <button onClick={() => setLanguage('om')}>Switch to Oromo</button>
+    </>
+  );
+}
+```
+
+---
+
+## How `t()` works
+
+Keys in story JSON files are dot-separated paths into the translations object:
+
+| Key | Resolves to |
+|---|---|
+| `roosters_plan.title` | The page title in the active language |
+| `roosters_plan.text.0` | The first paragraph of that page |
+| `the_lesson.choices.0` | The label for the first choice button |
+
+If a key is not found in the active language, the key string itself is returned — so hardcoded strings always display as-is.
+
+---
+
+## Supported languages
+
+Tigrinya · Amharic · Oromo · Somali · Afar · Sidamo · Wolaytta · Ge'ez

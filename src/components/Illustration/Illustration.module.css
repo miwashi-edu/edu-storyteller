@@ -1,0 +1,64 @@
+.container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 28px 32px;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.72) 40%);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.title {
+    margin: 0;
+    font-size: 1.6rem;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 1.1rem;
+    line-height: 1.55;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.text p {
+    margin: 0;
+}
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.choice {
+    padding: 11px 18px;
+    font-size: 1rem;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 6px;
+    text-align: left;
+    transition: background 0.15s;
+}
+
+.choice:hover {
+    background: rgba(255, 255, 255, 0.32);
+}

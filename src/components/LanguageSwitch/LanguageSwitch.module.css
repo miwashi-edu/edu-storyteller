@@ -1,0 +1,106 @@
+.root {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.menuRoot {
+    position: relative;
+    display: inline-block;
+    z-index: 999;
+}
+
+/* ── Trigger / inline buttons ── */
+.button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 8px;
+    height: 36px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(4px);
+    cursor: pointer;
+    user-select: none;
+    line-height: 1;
+    transition: opacity 120ms ease, box-shadow 120ms ease;
+}
+
+.active {
+    opacity: 1;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.inactive {
+    opacity: 0.45;
+}
+
+.disabled {
+    opacity: 0.35;
+    cursor: default;
+    pointer-events: none;
+}
+
+/* ── Flag emoji ── */
+.flag {
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+/* ── Short language code label ── */
+.code {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #444;
+}
+
+/* ── Dropdown menu ── */
+.menu {
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    padding: 6px;
+    margin: 0;
+    list-style: none;
+    min-width: 220px;
+
+    background: white;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 8px 12px;
+    background: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.menuItem:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.menuItemActive {
+    background: rgba(0, 0, 0, 0.06);
+}
+
+.menuLabel {
+    font-size: 0.9rem;
+    flex: 1;
+}
+
+.check {
+    margin-left: auto;
+    font-size: 0.85rem;
+    opacity: 0.6;
+}

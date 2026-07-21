@@ -1,0 +1,43 @@
+{/* ConfigProvider docs */}
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Providers/ConfigProvider" />
+
+# ConfigProvider
+
+Makes the app configuration available to every component in the tree via `useConfig()`.
+
+It wraps the config assembled at startup — languages list and story translations — and provides it once, synchronously, with no loading state.
+
+---
+
+## What it provides
+
+| Key | What it is |
+|---|---|
+| `LANGUAGES` | Array of supported languages — each has a `code`, `label`, and `flag` |
+| `translations` | All story text in every supported language |
+
+---
+
+## Usage
+
+Wrap your app (or a Storybook story) at the top level:
+
+```jsx
+import { ConfigProvider } from '@/providers';
+
+<ConfigProvider>
+  <App />
+</ConfigProvider>
+```
+
+`ConfigProvider` should sit outside `LanguageProvider` since `LanguageProvider` reads translations from config:
+
+```jsx
+<ConfigProvider>
+  <LanguageProvider defaultLocale="ti" translations={translations}>
+    <App />
+  </LanguageProvider>
+</ConfigProvider>
+```

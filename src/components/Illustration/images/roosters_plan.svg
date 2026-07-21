@@ -1,0 +1,39 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDF3DA"/>
+      <stop offset="100%" stop-color="#F5D98B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky1)"/>
+  <circle cx="680" cy="90" r="55" fill="#F7B733"/>
+  <path d="M0 420 Q200 370 400 420 T800 420 V600 H0 Z" fill="#C99A4B"/>
+  <path d="M0 460 Q200 430 400 460 T800 460 V600 H0 Z" fill="#A97C33"/>
+  <ellipse cx="150" cy="470" rx="70" ry="18" fill="#8FAA5B"/>
+  <ellipse cx="640" cy="500" rx="90" ry="20" fill="#8FAA5B"/>
+
+  <!-- small crowd of animals, laughing, in background -->
+  <g opacity="0.85">
+    <ellipse cx="230" cy="440" rx="22" ry="16" fill="#B98A4E"/>
+    <circle cx="245" cy="425" r="10" fill="#B98A4E"/>
+    <ellipse cx="600" cy="450" rx="26" ry="18" fill="#8B7355"/>
+    <circle cx="618" cy="433" r="11" fill="#8B7355"/>
+  </g>
+
+  <!-- Rooster, center stage, confident pose -->
+  <g transform="translate(400,380)">
+    <ellipse cx="0" cy="60" rx="55" ry="16" fill="#00000022"/>
+    <path d="M0 -60 C-40 -55 -55 -10 -40 30 C-25 55 25 55 40 30 C58 -5 40 -55 0 -60 Z" fill="#E4572E"/>
+    <path d="M-35 10 C-55 15 -60 40 -45 55 C-30 60 -20 45 -25 25 Z" fill="#C4472A"/>
+    <path d="M30 -10 C55 -5 65 20 50 40 C35 50 20 35 22 15 Z" fill="#F2994A"/>
+    <circle cx="-30" cy="-30" r="20" fill="#F2994A"/>
+    <path d="M-40 -50 C-45 -65 -30 -70 -25 -58 C-20 -70 -5 -68 -8 -52 C-2 -68 12 -62 5 -48 Z" fill="#C4262B"/>
+    <path d="M-42 -25 L-58 -20 L-42 -15 Z" fill="#F2C94C"/>
+    <circle cx="-33" cy="-33" r="3" fill="#2B2B2B"/>
+    <path d="M-8 -18 C4 -22 6 -10 -8 -10 Z" fill="#EB5757"/>
+    <line x1="-5" y1="70" x2="-15" y2="95" stroke="#F2994A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="10" y1="70" x2="18" y2="95" stroke="#F2994A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <text x="400" y="70" font-family="Georgia, serif" font-size="34" fill="#5A3E1B" text-anchor="middle" font-weight="bold">The Rooster's Plan</text>
+</svg>

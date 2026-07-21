@@ -1,0 +1,49 @@
+<svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCEAB0"/>
+      <stop offset="100%" stop-color="#F2B84B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#sky6)"/>
+  <path d="M0 440 Q200 400 400 440 T800 440 V600 H0 Z" fill="#C99A4B"/>
+  <path d="M0 480 Q200 450 400 480 T800 480 V600 H0 Z" fill="#A97C33"/>
+
+  <!-- confetti-like stars -->
+  <g fill="#EB5757">
+    <circle cx="120" cy="150" r="6"/>
+    <circle cx="680" cy="180" r="6"/>
+    <circle cx="250" cy="100" r="5"/>
+  </g>
+  <g fill="#4A6FA5">
+    <circle cx="560" cy="120" r="6"/>
+    <circle cx="330" cy="160" r="5"/>
+  </g>
+  <g fill="#6FCF97">
+    <circle cx="450" cy="90" r="6"/>
+    <circle cx="190" cy="200" r="5"/>
+  </g>
+
+  <!-- Rooster raised up in the center, proud -->
+  <g transform="translate(400,400)">
+    <ellipse cx="0" cy="80" rx="60" ry="16" fill="#00000022"/>
+    <path d="M0 -60 C-38 -55 -52 -8 -38 30 C-24 54 24 54 38 30 C56 -8 38 -55 0 -60 Z" fill="#E4572E"/>
+    <circle cx="-30" cy="-30" r="20" fill="#F2994A"/>
+    <path d="M-40 -50 C-45 -65 -30 -70 -25 -58 C-20 -70 -5 -68 -8 -52 Z" fill="#C4262B"/>
+    <circle cx="-33" cy="-33" r="3" fill="#2B2B2B"/>
+    <path d="M-42 -25 L-58 -20 L-42 -15 Z" fill="#F2C94C"/>
+    <line x1="-30" y1="55" x2="-45" y2="30" stroke="#F2994A" stroke-width="6" stroke-linecap="round"/>
+    <line x1="30" y1="55" x2="48" y2="25" stroke="#F2994A" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- friends gathered around, small silhouettes -->
+  <circle cx="220" cy="470" r="34" fill="#B5651D"/>
+  <ellipse cx="230" cy="500" rx="40" ry="18" fill="#E3A857"/>
+
+  <path d="M540 470 Q560 440 580 470 T620 470" stroke="#4F7942" stroke-width="12" fill="none" stroke-linecap="round"/>
+
+  <ellipse cx="620" cy="460" rx="45" ry="28" fill="#EDE6DA"/>
+  <circle cx="580" cy="448" r="15" fill="#EDE6DA"/>
+
+  <text x="400" y="70" font-family="Georgia, serif" font-size="34" fill="#5A3E1B" text-anchor="middle" font-weight="bold">A Clever Victory</text>
+</svg>

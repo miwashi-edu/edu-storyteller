@@ -1,0 +1,71 @@
+[
+  {
+    "illustration": "roosters_plan",
+    "title": "roosters_plan.title",
+    "text": [
+      "roosters_plan.text.0",
+      "roosters_plan.text.1",
+      "roosters_plan.text.2"
+    ]
+  },
+  {
+    "illustration": "gathering_friends",
+    "title": "gathering_friends.title",
+    "text": [
+      "gathering_friends.text.0",
+      "gathering_friends.text.1",
+      "gathering_friends.text.2",
+      "gathering_friends.text.3"
+    ]
+  },
+  {
+    "illustration": "mouses_job",
+    "title": "mouses_job.title",
+    "text": [
+      "mouses_job.text.0",
+      "mouses_job.text.1",
+      "mouses_job.text.2"
+    ]
+  },
+  {
+    "illustration": "lion_roars",
+    "title": "lion_roars.title",
+    "text": [
+      "lion_roars.text.0",
+      "lion_roars.text.1",
+      "lion_roars.text.2"
+    ]
+  },
+  {
+    "illustration": "each_friend_helps",
+    "title": "each_friend_helps.title",
+    "text": [
+      "each_friend_helps.text.0",
+      "each_friend_helps.text.1",
+      "each_friend_helps.text.2"
+    ]
+  },
+  {
+    "illustration": "clever_victory",
+    "title": "clever_victory.title",
+    "text": [
+      "clever_victory.text.0",
+      "clever_victory.text.1",
+      "clever_victory.text.2"
+    ]
+  },
+  {
+    "illustration": "the_lesson",
+    "title": "the_lesson.title",
+    "text": [
+      "the_lesson.text.0",
+      "the_lesson.text.1"
+    ],
+    "choices": [
+      {
+        "text": "the_lesson.choices.0",
+        "nextPage": 0
+      }
+    ]
+  }
+]
